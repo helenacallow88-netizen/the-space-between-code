@@ -22,9 +22,10 @@ function Contact() {
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    const form = event.currentTarget;
     setSubmitting(true);
     setSubmitError("");
-    const formData = Object.fromEntries(Array.from(new FormData(event.currentTarget).entries(), ([key, value]) => [key, String(value)]));
+    const formData = Object.fromEntries(Array.from(new FormData(form).entries(), ([key, value]) => [key, String(value)]));
     try {
       const response = await fetch("/netlify-form.html", {
         method: "POST",
@@ -32,7 +33,7 @@ function Contact() {
         body: encode({ "form-name": "contact", ...formData }),
       });
       if (!response.ok) throw new Error(`Form submission failed with status ${response.status}`);
-      event.currentTarget.reset();
+      form.reset();
       setSent(true);
     } catch {
       setSubmitError("Your message could not be sent. Please try again, or email me directly.");
