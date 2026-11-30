@@ -18,7 +18,7 @@ function GiftVouchers() {
   const [standardGatheringsLive, setStandardGatheringsLive] = useState(false);
   useEffect(() => {
     const start = Date.parse("2026-11-27T00:00:00Z");
-    const end = Date.parse("2026-11-30T00:00:00Z");
+    const end = Date.parse("2026-12-05T00:00:00Z");
     let timer: ReturnType<typeof setTimeout> | undefined;
     const refresh = () => {
       if (timer !== undefined) clearTimeout(timer);
@@ -42,7 +42,7 @@ function GiftVouchers() {
         <div className="container-prose grid items-center gap-12 md:grid-cols-12">
           <div className="md:col-span-7">
             <p className="eyebrow">The Space Between • Gift vouchers</p>
-            {promo && <p className="mt-4 text-sm font-medium text-terracotta">Black Friday gift voucher offers • 27–29 November</p>}
+            {promo && <p className="mt-4 text-sm font-medium text-terracotta">Extended Launch Offer • Until midnight on Friday 4 December</p>}
             <h1 className="mt-5 text-4xl md:text-6xl">{promo ? <>Give a little space <span className="italic text-terracotta">this Christmas.</span></> : <>Give someone <span className="italic text-terracotta">a moment to pause.</span></>}</h1>
             <p className="mt-6 font-serif text-xl leading-relaxed md:text-2xl">A thoughtful gift of time, care and relaxation.</p>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">Treat someone special to a restorative massage or give friends and loved ones a private pamper gathering. Choose an experience, add a personal message and send a gift voucher by email.</p>
