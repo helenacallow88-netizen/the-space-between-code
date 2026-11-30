@@ -22,24 +22,24 @@ const offers = [
   {
     title: "Coaching",
     image: coachingImg,
-    eyebrow: "Individuals • Leaders • Groups",
-    description: "A space to come as you are, without judgement or expectation. To pause, explore, be curious and connect more deeply with yourself. Through conversation, reflection and listening to the whole of you, we make room for new perspectives, possibilities and whatever might emerge along the way.",
+    eyebrow: "Personal • Professional • One to one",
+    description: "For people navigating change, exploring identity, confidence or belonging, and seeking to better understand themselves and how they relate to others.",
     to: "/individuals" as const,
     action: "Explore coaching",
   },
   {
-    title: "Consulting",
+    title: "Workplaces",
     image: consultingImg,
-    eyebrow: "Founders • Leaders • Teams",
-    description: "A trusted thought partner for the people side of running a business. Navigate relationships, communication, feedback, boundaries and change — balancing what the business needs with how people experience it.",
+    eyebrow: "Leaders • Teams • Organisations",
+    description: "Coaching, consulting, facilitation and wellbeing to support leaders, strengthen working relationships and help organisations navigate change.",
     to: "/organisations" as const,
-    action: "Explore consulting",
+    action: "Explore workplaces",
   },
   {
     title: "Wellbeing",
     image: wellbeingImg,
-    eyebrow: "Individuals • Groups • Workplaces",
-    description: "Restore, reconnect and make space for yourself. Indian Head and Hand Massage, cosy pamper gatherings, grounding, mindful movement and bespoke workplace wellbeing sessions.",
+    eyebrow: "Individuals • Friends • Groups",
+    description: "Individual massage treatments and private pamper gatherings, offering space to rest, recharge and reconnect.",
     to: "/experiences" as const,
     action: "Explore wellbeing",
   },
@@ -94,8 +94,8 @@ function Home() {
           <div className="md:col-span-7">
             <p className="eyebrow">Coaching • Consulting • Wellbeing</p>
             <h1 className="mt-7 text-balance text-4xl leading-[1.08] md:text-6xl lg:text-7xl">Space to pause. <span className="italic text-terracotta">Perspective to move forward.</span></h1>
-            <p className="mt-8 max-w-xl font-serif text-xl leading-relaxed md:text-2xl">Through coaching, consulting and wellbeing, I help individuals, leaders and organisations step out of the everyday noise, better understand themselves and others, and reconnect with what matters.</p>
-            <p className="mt-5 max-w-xl text-lg italic leading-relaxed text-muted-foreground">Because sometimes, seeing things differently changes everything.</p>
+            <p className="mt-8 max-w-xl font-serif text-xl leading-relaxed md:text-2xl">I bring a little more space, perspective and connection to the way we live, work and relate.</p>
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">Whether you’re looking to better understand yourself, navigate challenges with others, create a healthier workplace or simply take some time to rest and recharge, The Space Between is here for you.</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <a href="#services" className="rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground hover:opacity-90">Explore my services</a>
               <Link to="/contact" className="rounded-full border border-foreground/25 px-6 py-3 text-sm text-foreground hover:bg-foreground/5">Let's talk</Link>
@@ -111,7 +111,7 @@ function Home() {
           <h2 className="mt-4 max-w-3xl text-3xl md:text-5xl">Three ways to make space for what matters.</h2>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">Each service has its own purpose. Together, they reflect my belief that we're more than our job titles, our thoughts or a single part of our lives.</p>
           <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {offers.map((offer) => (
+            {[offers[0], offers[2], offers[1]].map((offer) => (
               <Link key={offer.title} to={offer.to} className="group flex flex-col overflow-hidden rounded-[1.75rem] border border-border bg-card transition-shadow hover:shadow-xl">
                 <img src={offer.image} alt="" className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.025]" loading="lazy" />
                 <div className="flex flex-1 flex-col p-7">
@@ -128,27 +128,6 @@ function Home() {
 
       <section className="surface-clay py-16 md:py-20"><div className="container-prose grid items-center gap-8 md:grid-cols-12"><div className="md:col-span-8"><p className="eyebrow">Wellbeing gift vouchers</p><h2 className="mt-4 text-3xl md:text-4xl">Give someone a moment to pause.</h2><p className="mt-4 text-lg text-muted-foreground">A thoughtful gift of relaxation: Indian Head Massage, Head &amp; Hand Massage or a private pamper gathering, with e-vouchers delivered by email.</p></div><div className="md:col-span-4 md:text-right"><Link to="/gift-vouchers" className="inline-flex rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground">Explore gift vouchers</Link></div></div></section>
 
-      <section className="surface-clay py-20 md:py-28">
-        <div className="container-prose grid items-center gap-12 md:grid-cols-12">
-          <div className="md:col-span-7">
-            <p className="eyebrow">Signature experience</p>
-            <h2 className="mt-5 text-4xl md:text-5xl">The Space <span className="italic text-terracotta">to Lead.</span></h2>
-            <p className="mt-5 font-serif text-xl leading-relaxed">Step away from the everyday. Make space for the leader and the person behind it.</p>
-            <p className="mt-5 text-lg leading-relaxed text-muted-foreground">An experience created around you, combining thoughtful coaching, practical leadership support and restorative wellbeing. We might walk and talk by the sea, explore a challenging people situation, reflect on your leadership patterns, share lunch and include an optional massage.</p>
-            <p className="mt-4 text-muted-foreground">Half-day, full-day or bespoke. In person at a peaceful location or online, with grounding and self-led practices adapted to the format.</p>
-            <Link to="/space-to-lead" className="mt-8 inline-flex rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground hover:opacity-90">Discover The Space to Lead</Link>
-          </div>
-          <div className="md:col-span-5 rounded-[1.75rem] border border-foreground/10 bg-cream/70 p-8 md:p-10">
-            <p className="eyebrow">What you'll take away</p>
-            <ul className="mt-6 space-y-5 font-serif text-xl leading-snug">
-              <li>More clarity about what is really going on.</li>
-              <li>Fresh perspectives on leadership and relationships.</li>
-              <li>Practical next steps to put into action.</li>
-              <li>Space to feel grounded and restored.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
 
       <section className="py-20 md:py-28">
         <div className="container-prose grid gap-12 md:grid-cols-12">
