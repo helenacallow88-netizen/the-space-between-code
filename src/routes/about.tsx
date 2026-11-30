@@ -16,9 +16,9 @@ export const Route = createFileRoute("/about")({
 const experience = [
   "15+ years in people development, leadership and programme delivery",
   "Led national coaching teams and supported leaders and early-career professionals",
-  "ICF accredited Level 5 Diploma in Personal Performance Coaching",
+  "Level 5 Diploma in Personal Performance Coaching — The Coaching Academy (ICF-accredited training)",
   "Neuro-linguistic Programming (NLP)",
-  "Level 2 Body-Oriented Coaching training with The Somatic School",
+  "Level 2 Body-Oriented Coaching training with The Somatic School (ICF-accredited training)",
   "Experienced facilitator, event host and constructive leadership thought partner",
   "Founded and led a People of Colour network",
 ];
