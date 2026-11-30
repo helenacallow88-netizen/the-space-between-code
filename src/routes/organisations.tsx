@@ -3,9 +3,9 @@ import image from "@/assets/organizations-visual.jpg";
 
 export const Route = createFileRoute("/organisations")({
   head: () => ({ meta: [
-    { title: "Consulting — The Space Between" },
-    { name: "description", content: "People-centred leadership consulting and thought partnership for founders, business owners and growing teams. Practical support with communication, feedback, relationships and change." },
-    { property: "og:title", content: "Consulting — The Space Between" },
+    { title: "Workplaces — The Space Between" },
+    { name: "description", content: "Leadership coaching, people-centred consulting, facilitation and workplace wellbeing for businesses and organisations." },
+    { property: "og:title", content: "Workplaces — The Space Between" },
   ] }),
   component: Consulting,
 });
@@ -17,39 +17,28 @@ const support = [
   { title: "Team connection & facilitation", body: "Thoughtful workshops and facilitated conversations that build understanding, trust and clearer ways of working together." },
 ];
 
-const formats = [
-  { title: "Leadership clarity session", detail: "One-off • Focused", body: "A dedicated conversation when you need to untangle a particular leadership or people challenge and leave with fresh perspective and practical next steps." },
-  { title: "Ongoing leadership partnership", detail: "Monthly or bespoke", body: "Regular, trusted support as your people, business and leadership evolve. More continuity, accountability and room to turn insight into action." },
-  { title: "The Space to Lead", detail: "Immersive • In person or online", body: "Step away from the day-to-day for an experience blending leadership reflection, problem-solving and optional wellbeing practices, created around you." },
-];
+
 
 function Consulting() {
   return (
     <>
       <section className="surface-warm"><div className="container-prose grid gap-12 pb-20 pt-16 md:grid-cols-12 md:items-center md:pb-28 md:pt-24">
-        <div className="md:col-span-7"><p className="eyebrow">Consulting</p><h1 className="mt-6 text-4xl md:text-6xl">The people side <span className="italic text-terracotta">of business.</span></h1>
-          <p className="mt-7 font-serif text-xl leading-relaxed md:text-2xl">Practical support, fresh perspectives and honest conversations for people who lead people.</p>
-          <p className="mt-5 text-lg leading-relaxed text-muted-foreground">Running a business and leading people are two different things. I work alongside founders, business owners and leaders as a trusted thought partner — helping you navigate people challenges, develop your leadership and make decisions that work for both the business and the people behind it.</p>
-          <Link to="/contact" className="mt-8 inline-flex rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground">Talk about your challenge</Link></div>
+        <div className="md:col-span-7"><p className="eyebrow">Workplaces</p><h1 className="mt-6 text-4xl md:text-6xl">Bringing the human side <span className="italic text-terracotta">of business into focus.</span></h1>
+          <p className="mt-7 font-serif text-xl leading-relaxed md:text-2xl">Strengthening working relationships, developing leaders and creating space for connection.</p>
+          <p className="mt-5 text-lg leading-relaxed text-muted-foreground">I work with businesses and organisations to navigate change and create environments where people feel connected, valued and able to thrive. My work explores how people relate to themselves, their colleagues and the purpose of the organisation.</p>
+          <Link to="/contact" className="mt-8 inline-flex rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground">Explore how we can work together</Link></div>
         <div className="md:col-span-5"><img src={image} alt="" className="aspect-[4/5] w-full rounded-[2rem] object-cover" /></div>
       </div></section>
 
-      <section className="py-20 md:py-28"><div className="container-prose max-w-3xl space-y-5 text-lg leading-relaxed text-muted-foreground">
-        <p className="font-serif text-2xl text-foreground md:text-3xl">You might be brilliant at what you do and still feel unsure when it comes to managing people.</p>
-        <p>Perhaps you've grown a business from something you love. Now you're managing staff, navigating relationships, giving feedback, setting boundaries and making decisions that affect others. You don't need to figure it all out alone.</p>
-        <p>I've led teams and worked closely with senior leaders, while also being the person who speaks up for employees. I understand delivery pressures and the importance of how decisions land with people. My role is to help you see the whole picture, ask useful questions and find a way forward.</p>
-      </div></section>
+      <section className="py-20 md:py-28"><div className="container-prose"><p className="eyebrow">How I can work with your organisation</p><div className="mt-8 grid gap-6 md:grid-cols-3">{[{title:"Leadership coaching & consulting",question:"Are you a founder, CEO or someone who leads people?",body:"A trusted thought partner for the complexities of leading people. Combining coaching, mentoring and consulting, I support you to navigate team dynamics, difficult conversations, leadership challenges and people-related decisions."},{title:"Organisational consulting & facilitation",question:"Do you want to strengthen how your people work together?",body:"Making space for different voices, understanding what's really happening and bridging the gap between leadership intentions and people's lived experiences. Bespoke workshops and facilitation can support team dynamics, communication, trust and navigating change."},{title:"Workplace wellbeing & connection",question:"Do you want to bring a little more joy and connection to work?",body:"Through movement, playful activities, shared experiences and restorative massage, I create opportunities for people to build trust, explore new ways of working together, have fun and unwind."}].map(s=><article key={s.title} className="rounded-[1.5rem] border border-border bg-card p-7"><h2 className="text-2xl">{s.title}</h2><p className="mt-4 font-medium">{s.question}</p><p className="mt-4 text-muted-foreground">{s.body}</p><Link to="/contact" className="mt-6 inline-flex text-sm underline underline-offset-4">Let's talk →</Link></article>)}</div><p className="mt-6 text-muted-foreground">Personally delivered support, tailored to the needs and size of your team. Get in touch to discuss formats and pricing.</p></div></section>
 
       <section className="surface-sage py-20 md:py-28"><div className="container-prose">
         <p className="eyebrow">Where I can help</p><h2 className="mt-4 text-3xl md:text-4xl">Real people challenges. Practical support.</h2>
         <div className="mt-10 grid gap-5 md:grid-cols-2">{support.map(s => <article key={s.title} className="rounded-[1.5rem] border border-border bg-card p-8"><h3 className="text-2xl">{s.title}</h3><p className="mt-4 leading-relaxed text-muted-foreground">{s.body}</p></article>)}</div>
       </div></section>
 
-      <section className="py-20 md:py-28"><div className="container-prose">
-        <p className="eyebrow">Ways to work together</p><h2 className="mt-4 text-3xl md:text-4xl">A one-off conversation or a partner alongside you.</h2>
-        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">Ongoing work creates space to reflect, try things out and keep learning. We can also begin with one focused session if there's something immediate you want to explore.</p>
-        <div className="mt-10 grid gap-6 md:grid-cols-3">{formats.map(f => <article key={f.title} className="rounded-[1.5rem] border border-border p-7"><p className="eyebrow">{f.detail}</p><h3 className="mt-4 text-2xl">{f.title}</h3><p className="mt-4 text-muted-foreground">{f.body}</p>{f.title === "The Space to Lead" ? <Link to="/space-to-lead" className="mt-6 inline-flex text-sm underline underline-offset-4">Explore the experience →</Link> : null}</article>)}</div>
-      </div></section>
+      <section className="py-20 md:py-28"><div className="container-prose"><p className="eyebrow">My consulting process</p><h2 className="mt-4 text-3xl md:text-4xl">From listening to meaningful action.</h2><div className="mt-10 grid gap-5 md:grid-cols-4">{[{title:"Listen",body:"Understand people's experiences and perspectives across the organisation."},{title:"Make sense",body:"Identify patterns, tensions, relational dynamics and opportunities for change."},{title:"Reflect and challenge",body:"Share insights, explore assumptions and bring different perspectives into the conversation."},{title:"Move forward",body:"Facilitate decisions and practical action that support both people and organisational purpose."}].map((s,i)=><article key={s.title} className="rounded-[1.5rem] border border-border p-6"><p className="eyebrow">0{i+1}</p><h3 className="mt-4 text-2xl">{s.title}</h3><p className="mt-4 text-muted-foreground">{s.body}</p></article>)}</div></div></section>
+      <section className="surface-sage py-20 md:py-24"><div className="container-prose max-w-3xl"><p className="eyebrow">Identity, inclusion & belonging</p><h2 className="mt-4 text-3xl md:text-4xl">Making space for different voices.</h2><p className="mt-5 text-lg text-muted-foreground">Our identities and lived experiences shape how we experience the workplace, how we relate to others and whether we feel a genuine sense of belonging.</p><p className="mt-4 text-lg text-muted-foreground">Drawing on my personal and professional experience, including founding and leading a People of Colour network, I have a particular interest in creating spaces where people of colour feel seen, heard and valued, and where organisations can explore identity, inclusion and belonging through meaningful and sometimes challenging conversations.</p></div></section>
 
       <section className="surface-clay py-20 md:py-24"><div className="container-prose grid gap-8 md:grid-cols-12"><div className="md:col-span-4"><p className="eyebrow">My approach</p><h2 className="mt-4 text-3xl md:text-4xl">Human, not fluffy.</h2></div><div className="space-y-5 text-lg leading-relaxed text-muted-foreground md:col-span-8"><p>I'm warm, supportive and honest. I care about how people feel, and I care about what actually changes. We'll explore the situation from different angles, challenge assumptions and agree realistic steps you can take.</p><p>My particular strength is the human side of leadership. If a project also needs specialist HR policies, systems or operational processes, I can discuss involving an appropriate specialist rather than pretending to cover everything myself.</p><p className="font-serif text-2xl text-foreground">Good leadership isn't just what you achieve. It's how you bring people with you.</p></div></div></section>
       <section className="py-20 md:py-28"><div className="container-prose">
