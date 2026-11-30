@@ -83,8 +83,8 @@ function About() {
         <p className="eyebrow">Ways to work together</p><h2 className="mt-4 text-3xl md:text-4xl">What would you like to make space for?</h2>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           <WorkLink to="/individuals" eyebrow="Coaching" title="Clarity and growth." body="Space to reflect, understand yourself and take meaningful steps forward." />
-          <WorkLink to="/organisations" eyebrow="Consulting" title="The people side of business." body="A trusted thinking partner for leaders navigating real people challenges." />
-          <WorkLink to="/experiences" eyebrow="Wellbeing" title="Rest and connection." body="Massage, pamper gatherings, movement and workplace experiences." />
+          <WorkLink to="/organisations" eyebrow="Workplaces" title="The people side of business." body="Leadership support, consulting, facilitation and workplace wellbeing." />
+          <WorkLink to="/experiences" eyebrow="Wellbeing" title="Rest and connection." body="Massage and private pamper gatherings." />
         </div>
       </div></section>
 
