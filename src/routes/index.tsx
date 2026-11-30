@@ -45,11 +45,11 @@ const offers = [
   },
 ];
 
-// Black Friday 2026: UK local time is GMT during this window.
+// Extended launch offer 2026: UK local time is GMT during this window.
 const campaignStart = Date.parse("2026-11-27T00:00:00Z");
-const campaignEnd = Date.parse("2026-11-30T00:00:00Z");
+const campaignEnd = Date.parse("2026-12-05T00:00:00Z");
 
-function BlackFridayBanner() {
+function ExtendedLaunchBanner() {
   const [visible, setVisible] = useState(false);
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout> | undefined;
@@ -69,16 +69,16 @@ function BlackFridayBanner() {
   }, []);
   if (!visible) return null;
   return (
-    <section aria-label="Black Friday gift voucher offers" className="surface-clay border-b border-border">
+    <section aria-label="Extended Launch Offer gift vouchers" className="surface-clay border-b border-border">
       <div className="container-prose grid items-center gap-5 py-8 md:grid-cols-12 md:py-10">
         <div className="md:col-span-8">
-          <p className="eyebrow">A little Black Friday treat • 27–29 November</p>
+          <p className="eyebrow">Extended Launch Offer • Until Friday 4 December</p>
           <h2 className="mt-3 text-3xl md:text-4xl">Give a little space <span className="italic text-terracotta">this Christmas.</span></h2>
-          <p className="mt-3 text-lg text-muted-foreground">A little gift of rest, care and connection. Save £5 per person on massage and A Little Space Together pamper gathering gift vouchers this weekend.</p>
+          <p className="mt-3 text-lg text-muted-foreground">Give the gift of rest, care and connection. Enjoy £5 off per person on massage and private pamper gathering gift vouchers until midnight on Friday.</p>
           <p className="mt-2 text-sm text-muted-foreground">Massage from £40 • Private gatherings from £160 • Vouchers valid for 12 months.</p>
         </div>
         <div className="md:col-span-4 md:text-right">
-          <Link to="/gift-vouchers" className="inline-flex rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground hover:opacity-90">Explore Black Friday gift vouchers</Link>
+          <Link to="/gift-vouchers" className="inline-flex rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground hover:opacity-90">Explore gift vouchers</Link>
         </div>
       </div>
     </section>
@@ -88,7 +88,7 @@ function BlackFridayBanner() {
 function Home() {
   return (
     <>
-      <BlackFridayBanner />
+      <ExtendedLaunchBanner />
       <section className="surface-warm">
         <div className="container-prose grid gap-12 pb-20 pt-16 md:grid-cols-12 md:items-center md:pb-28 md:pt-24">
           <div className="md:col-span-7">
