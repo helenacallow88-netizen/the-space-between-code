@@ -134,7 +134,6 @@ function RootShell({ children }: { children: ReactNode }) {
 function SiteHeader() {
   const [open, setOpen] = useState(false);
   const links = [
-    { to: "/", label: "Home" },
     { to: "/individuals", label: "Coaching" },
     { to: "/experiences", label: "Wellbeing" },
     { to: "/organisations", label: "Workplaces" },
@@ -159,7 +158,7 @@ function SiteHeader() {
               to={l.to}
               className="text-sm text-muted-foreground transition-colors hover:text-foreground"
               activeProps={{ className: "text-sm text-foreground" }}
-              activeOptions={{ exact: l.to === "/" }}
+              activeOptions={{ exact: true }}
             >
               {l.label}
             </Link>
