@@ -66,14 +66,14 @@ function GiftVouchers() {
           <h2 className="mt-4 text-3xl md:text-4xl">A little space for yourself.</h2>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             <article className="flex flex-col rounded-[1.75rem] border border-border bg-card p-8">
-              <img src="/Warm%20Spa%20Neck%20Massage%20Retreat%20(1).png" alt="Seated Indian Head Massage focusing on shoulders and upper back" className="mb-6 aspect-[4/3] w-full rounded-xl object-cover" loading="lazy" />
+              <img src="/upper%20back%20thumbs.JPG" alt="Seated Indian Head Massage focusing on shoulders and upper back" className="mb-6 aspect-[4/3] w-full rounded-xl object-cover" loading="lazy" />
               <p className="eyebrow">45 minutes • {promo ? <><s>£45</s> £40</> : "£45"}</p>
               <h3 className="mt-4 text-2xl">Indian Head Massage</h3>
               <p className="mt-4 flex-1 leading-relaxed text-muted-foreground">A nurturing seated treatment for the upper back, shoulders, neck, head and face. Aromatic oils are used on the skin, with oil-free techniques for the hair and head.</p>
               <a href={promo ? massageOffers : checkoutUrl} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex w-fit rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground">Choose this gift</a>
             </article>
             <article className="flex flex-col rounded-[1.75rem] border border-border bg-card p-8">
-              <img src="/hand_massage_website%20(1).png" alt="Seated hand massage with supported forearms" className="mb-6 aspect-[4/3] w-full rounded-xl object-cover" loading="lazy" />
+              <img src="/hand%20massage.JPG" alt="Seated hand massage with supported forearms" className="mb-6 aspect-[4/3] w-full rounded-xl object-cover" loading="lazy" />
               <p className="eyebrow">75 minutes • {promo ? <><s>£60</s> £55</> : "£60"}</p>
               <h3 className="mt-4 text-2xl">Indian Head &amp; Hand Massage</h3>
               <p className="mt-4 flex-1 leading-relaxed text-muted-foreground">A little extra time to relax, combining the seated Indian Head Massage with a soothing hand treatment — from head to fingertips.</p>
@@ -87,7 +87,7 @@ function GiftVouchers() {
           <p className="eyebrow">Private pamper gathering • West Hove</p>
           <h2 className="mt-4 text-3xl md:text-5xl">A Little Space <span className="italic text-terracotta">Together.</span></h2>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">Give the gift of time together. A cosy, alcohol-free gathering for friends and loved ones, with a 30-minute Indian Head or Hand Massage for each guest, welcome smoothies, herbal teas and homemade treats.</p>
-          <img src="/a_little_space_together_stripe.jpg" alt="Candlelit pamper gathering setting with refreshments and towels" className="mx-auto mt-8 w-full max-w-3xl rounded-[1.75rem]" loading="lazy" />
+          <img src="/laughing%20on%20floor.JPG" alt="Friends sharing laughter during a pamper gathering" className="mx-auto mt-8 w-full max-w-3xl rounded-[1.75rem]" loading="lazy" />
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             {[4, 5, 6].map(count => <article key={count} className="rounded-[1.5rem] border border-border bg-card p-6">
               <p className="eyebrow">{count} guests • One private gathering</p>
