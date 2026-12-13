@@ -53,33 +53,33 @@
   --radius: 0.5rem;
 
   /* Base palette */
-  --cream: oklch(0.972 0.012 80);       /* warm off-white */
-  --sand:  oklch(0.925 0.028 78);       /* soft sand */
-  --clay:  oklch(0.75 0.06 55);         /* warm clay */
-  --terracotta: oklch(0.6 0.11 45);     /* muted terracotta */
-  --sage:  oklch(0.72 0.04 140);        /* soft sage */
-  --rose:  oklch(0.78 0.055 20);        /* dusty rose */
-  --ink:   oklch(0.28 0.02 45);         /* deep warm brown */
+  --cream: #fff7e9;       /* warm off-white */
+  --sand:  #efd0c4;       /* soft sand */
+  --clay:  #e8b8b9;         /* warm clay */
+  --terracotta: #ac4937;     /* muted terracotta */
+  --sage:  #cdd6c5;        /* soft sage */
+  --rose:  #e8b8b9;        /* dusty rose */
+  --ink:   #422638;         /* deep warm brown */
 
   /* Semantic */
   --background: var(--cream);
   --foreground: var(--ink);
-  --card: oklch(0.985 0.008 80);
+  --card: #fffaf2;
   --card-foreground: var(--ink);
-  --popover: oklch(0.985 0.008 80);
+  --popover: #fffaf2;
   --popover-foreground: var(--ink);
   --primary: var(--ink);
   --primary-foreground: var(--cream);
   --secondary: var(--sand);
   --secondary-foreground: var(--ink);
-  --muted: oklch(0.945 0.018 78);
-  --muted-foreground: oklch(0.48 0.025 55);
+  --muted: #f1e5e0;
+  --muted-foreground: #654d59;
   --accent: var(--terracotta);
   --accent-foreground: var(--cream);
   --destructive: oklch(0.55 0.18 25);
   --destructive-foreground: var(--cream);
-  --border: oklch(0.88 0.02 70);
-  --input: oklch(0.9 0.02 70);
+  --border: #d9c5c5;
+  --input: #d9c5c5;
   --ring: var(--terracotta);
 }
 
@@ -104,7 +104,7 @@
   h1, h2, h3, h4, h5 {
     font-family: var(--font-serif);
     font-weight: 400;
-    letter-spacing: -0.015em;
+    letter-spacing: -0.035em;
     line-height: 1.1;
   }
 
@@ -124,15 +124,15 @@
 }
 
 @utility surface-warm {
-  background: linear-gradient(180deg, var(--cream) 0%, var(--sand) 100%);
+  background: var(--cream);
 }
 
 @utility surface-clay {
-  background: color-mix(in oklab, var(--clay) 22%, var(--cream));
+  background: var(--clay);
 }
 
 @utility surface-sage {
-  background: color-mix(in oklab, var(--sage) 18%, var(--cream));
+  background: var(--sage);
 }
 
 @utility surface-ink {
@@ -153,3 +153,11 @@
   height: 1px;
   background: color-mix(in oklab, var(--ink) 18%, transparent);
 }
+
+/* Shared photographic treatment and accessible plum sections. */
+.brand-hero-photo { border-radius: 48% 48% 1rem 1rem; animation: brand-arrive .8s ease-out; }
+@keyframes brand-arrive { from { opacity:.5; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+.surface-ink h1,.surface-ink h2,.surface-ink h3 { color:var(--cream); }
+.surface-ink .eyebrow { color:var(--rose); }
+.surface-ink .text-muted-foreground { color:var(--cream); }
+@media (prefers-reduced-motion:reduce) { .brand-hero-photo { animation:none; } html {scroll-behavior:auto;} }
