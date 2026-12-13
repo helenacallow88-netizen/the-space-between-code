@@ -73,7 +73,7 @@ function GiftVouchers() {
               <a href={promo ? massageOffers : checkoutUrl} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex w-fit rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground">Choose this gift</a>
             </article>
             <article className="flex flex-col rounded-[1.75rem] border border-border bg-card p-8">
-              <img src="/hand%20massage.JPG" alt="Seated hand massage with supported forearms" className="mb-6 aspect-[4/3] w-full rounded-xl object-cover" loading="lazy" />
+              <img src="/close%20up%20knuckle%20in%20hand.JPG" alt="Close-up of a hand massage" className="mb-6 aspect-[4/3] w-full rounded-xl object-cover" loading="lazy" />
               <p className="eyebrow">75 minutes • {promo ? <><s>£60</s> £55</> : "£60"}</p>
               <h3 className="mt-4 text-2xl">Indian Head &amp; Hand Massage</h3>
               <p className="mt-4 flex-1 leading-relaxed text-muted-foreground">A little extra time to relax, combining the seated Indian Head Massage with a soothing hand treatment — from head to fingertips.</p>
