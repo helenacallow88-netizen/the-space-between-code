@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import heroImg from "@/assets/hero-threshold.jpg";
-import coachingImg from "@/assets/individuals-visual.jpg";
-import consultingImg from "@/assets/organizations-visual.jpg";
-import wellbeingImg from "@/assets/experiences-visual.jpg";
-import helenaImg from "@/assets/About me leopard print.jpeg";
+const heroImg = "/smiling%20listening%20with%20Jen.JPG";
+const coachingImg = "/open%20hands%20explaining.JPG";
+const consultingImg = "/LY%20facilitaor%20close%20up.webp";
+const wellbeingImg = "/close%20up%20hand%20on%20head%20and%20neck.JPG";
+const helenaImg = "/Emma%20and%20I%20laughing.JPG";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -87,7 +87,8 @@ function ExtendedLaunchBanner() {
 
 function Home() {
   return (
-    <>
+    <div className="tsb-home-refresh">
+      <style>{` .tsb-home-refresh { background:#fff7e9; color:#422638; } .tsb-home-refresh .surface-warm {background:#fff7e9;} .tsb-home-refresh .text-muted-foreground {color:#654d59;} .tsb-home-refresh .text-terracotta {color:#ac4937;} .tsb-home-refresh .bg-primary {background:#422638;color:#fff7e9;} .tsb-home-refresh .eyebrow {color:#784033;} .tsb-home-refresh .surface-clay {background:#e8b8b9;} .tsb-home-refresh .surface-sage,.tsb-home-refresh .surface-ink {background:#422638;color:#fff7e9;} .tsb-home-refresh .surface-sage h2,.tsb-home-refresh .surface-sage p,.tsb-home-refresh .surface-sage a,.tsb-home-refresh .surface-ink h2,.tsb-home-refresh .surface-ink p {color:#fff7e9;} .tsb-home-refresh .surface-sage .eyebrow,.tsb-home-refresh .surface-ink .eyebrow {color:#e8b8b9!important;} .tsb-home-refresh #services a:nth-child(1) {background:#efd0c4;} .tsb-home-refresh #services a:nth-child(2) {background:#e8b8b9;} .tsb-home-refresh #services a:nth-child(3) {background:#cdd6c5;} .tsb-home-refresh #services a {border:0;border-radius:5rem 5rem 1rem 1rem;} .tsb-home-refresh #services a img {aspect-ratio: 4/3;} .tsb-home-refresh h1,.tsb-home-refresh h2 {letter-spacing:-.045em;} .tsb-home-refresh .hero-photo {border-radius:48% 48% 1rem 1rem;animation:tsb-arrive .8s ease-out;} @keyframes tsb-arrive {from{opacity:.5;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}} @media(prefers-reduced-motion:reduce){.tsb-home-refresh *{animation:none!important;transition:none!important;}} `}</style>
       <ExtendedLaunchBanner />
       <section className="surface-warm">
         <div className="container-prose grid gap-12 pb-20 pt-16 md:grid-cols-12 md:items-center md:pb-28 md:pt-24">
@@ -101,10 +102,11 @@ function Home() {
               <Link to="/contact" className="rounded-full border border-foreground/25 px-6 py-3 text-sm text-foreground hover:bg-foreground/5">Let's talk</Link>
             </div>
           </div>
-          <div className="md:col-span-5"><img src={heroImg} alt="Warm light spilling through an open doorway" className="aspect-[4/5] w-full rounded-[2rem] object-cover shadow-[0_28px_60px_-32px_rgba(60,30,15,.35)]" /></div>
+          <div className="md:col-span-5"><img src={heroImg} alt="Helena listening during a coaching conversation" className="hero-photo aspect-[4/5] w-full rounded-[2rem] object-cover shadow-[0_28px_60px_-32px_rgba(60,30,15,.35)]" /></div>
         </div>
       </section>
 
+      <div className="bg-[#ac4937] px-6 py-5 text-center font-serif text-xl text-[#fff7e9]">For the whole person, and everything in between.</div>
       <section id="services" className="scroll-mt-24 py-20 md:py-28">
         <div className="container-prose">
           <p className="eyebrow">How we can work together</p>
@@ -142,7 +144,7 @@ function Home() {
 
       <section className="surface-sage py-20 md:py-24">
         <div className="container-prose grid items-center gap-10 md:grid-cols-12">
-          <div className="md:col-span-4"><img src={helenaImg} alt="Helena, founder of The Space Between" className="aspect-[4/5] w-full rounded-[1.75rem] object-cover" loading="lazy" /></div>
+          <div className="md:col-span-4"><img src={helenaImg} alt="Helena sharing laughter during a conversation" className="aspect-[4/5] w-full rounded-[1.75rem] object-cover" loading="lazy" /></div>
           <div className="md:col-span-8">
             <p className="eyebrow">Meet Helena</p>
             <h2 className="mt-4 text-3xl md:text-5xl">Come as you are. Discover what's possible.</h2>
@@ -183,6 +185,6 @@ function Home() {
           <Link to="/contact" className="mt-9 inline-flex rounded-full bg-cream px-6 py-3 text-sm text-ink hover:opacity-90">Start a conversation</Link>
         </div>
       </section>
-    </>
+    </div>
   );
 }
