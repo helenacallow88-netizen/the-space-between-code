@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import aboutImage from "@/assets/About me leopard print.jpeg";
+const aboutImage = "/Emma%20and%20I%20laughing.JPG";
 import natureImage from "@/assets/In nature selfie.jpeg";
 import tropicalImage from "@/assets/Surrounded by leaves.jpeg";
 import { SpaceBetweenMark } from "../components/space-between-mark";
@@ -33,7 +33,7 @@ function About() {
           <p className="mt-7 max-w-xl font-serif text-xl leading-relaxed md:text-2xl">For the whole person, and everything in between.</p><p className="mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground">I'm a coach, consultant and wellbeing practitioner who believes people are far more interesting than the boxes we put them in.</p>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">I love meaningful conversations, bringing people together and helping people see things differently. I bring warmth, curiosity and care, alongside a willingness to ask honest questions.</p>
         </div>
-        <div className="md:col-span-5"><div className="aspect-[3/4] overflow-hidden rounded-[2rem]"><img src={aboutImage} alt="Portrait of Helena, founder of The Space Between" width={1200} height={1400} loading="lazy" className="h-full w-full object-cover" /></div></div>
+        <div className="md:col-span-5"><div className="brand-hero-photo aspect-[3/4] overflow-hidden"><img src={aboutImage} alt="Helena sharing a moment of laughter" width={1200} height={1400} loading="lazy" className="h-full w-full object-cover" /></div></div>
       </div></section>
 
       <section className="py-20 md:py-28"><div className="container-prose grid gap-12 md:grid-cols-12">
