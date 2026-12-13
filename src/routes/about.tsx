@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 const aboutImage = "/Emma%20and%20I%20laughing.JPG";
-import natureImage from "@/assets/In nature selfie.jpeg";
+import natureImage from "@/assets/About me leopard print.jpeg";
 import tropicalImage from "@/assets/Surrounded by leaves.jpeg";
 import { SpaceBetweenMark } from "../components/space-between-mark";
 
@@ -47,7 +47,7 @@ function About() {
           <h2 className="mt-4 text-2xl">Care backed by experience.</h2>
           <ul className="mt-6 space-y-4">{experience.map(item => <li key={item} className="flex gap-3 text-foreground"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-terracotta" /><span>{item}</span></li>)}</ul>
         </div>
-        <figure className="mt-6 overflow-hidden rounded-[1.5rem]"><img src={natureImage} alt="Helena outdoors in the countryside, enjoying time in nature" className="aspect-[4/3] w-full object-cover" loading="lazy" /></figure></aside>
+        <figure className="mt-6 overflow-hidden rounded-[1.5rem]"><img src={natureImage} alt="Portrait of Helena wearing leopard print" className="aspect-[4/3] w-full object-cover" loading="lazy" /></figure></aside>
       </div></section>
 
       <section className="surface-clay py-20 md:py-28"><div className="container-prose grid gap-10 md:grid-cols-12">
