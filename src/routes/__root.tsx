@@ -100,9 +100,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { rel: "stylesheet", href: appCss },
       { rel: "manifest", href: "/site.webmanifest" },
-      { rel: "icon", href: "/space-between-icon.svg?v=2", type: "image/svg+xml" },
-      { rel: "shortcut icon", href: "/space-between-icon.svg", type: "image/svg+xml" },
-      { rel: "apple-touch-icon", href: "/space-between-icon.svg" },
+      { rel: "icon", href: "/Transparent%20logo.png?v=3", type: "image/png" },
+      { rel: "shortcut icon", href: "/Transparent%20logo.png", type: "image/png" },
+      { rel: "apple-touch-icon", href: "/Transparent%20logo.png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
