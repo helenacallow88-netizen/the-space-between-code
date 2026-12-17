@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-const aboutImage = "/Emma%20and%20I%20laughing.JPG";
-import natureImage from "@/assets/About me leopard print.jpeg";
-import tropicalImage from "@/assets/Surrounded by leaves.jpeg";
+import aboutImage from "@/assets/About me leopard print.jpeg";
+import natureImage from "@/assets/In nature selfie.jpeg";
+const tropicalImage = "/Emma%20and%20I%20laughing.JPG";
 import { SpaceBetweenMark } from "../components/space-between-mark";
 
 export const Route = createFileRoute("/about")({
@@ -33,7 +33,7 @@ function About() {
           <p className="mt-7 max-w-xl font-serif text-xl leading-relaxed md:text-2xl">For the whole person, and everything in between.</p><p className="mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground">I'm a coach, consultant and wellbeing practitioner who believes people are far more interesting than the boxes we put them in.</p>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">I love meaningful conversations, bringing people together and helping people see things differently. I bring warmth, curiosity and care, alongside a willingness to ask honest questions.</p>
         </div>
-        <div className="md:col-span-5"><div className="brand-hero-photo aspect-[3/4] overflow-hidden"><img src={aboutImage} alt="Helena sharing a moment of laughter" width={1200} height={1400} loading="lazy" className="h-full w-full object-cover" /></div></div>
+        <div className="md:col-span-5"><div className="brand-hero-photo aspect-[3/4] overflow-hidden"><img src={aboutImage} alt="Portrait of Helena wearing leopard print" width={1200} height={1400} loading="lazy" className="h-full w-full object-cover" /></div></div>
       </div></section>
 
       <section className="py-20 md:py-28"><div className="container-prose grid gap-12 md:grid-cols-12">
@@ -47,7 +47,7 @@ function About() {
           <h2 className="mt-4 text-2xl">Care backed by experience.</h2>
           <ul className="mt-6 space-y-4">{experience.map(item => <li key={item} className="flex gap-3 text-foreground"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-terracotta" /><span>{item}</span></li>)}</ul>
         </div>
-        <figure className="mt-6 overflow-hidden rounded-[1.5rem]"><img src={natureImage} alt="Portrait of Helena wearing leopard print" className="aspect-[4/3] w-full object-cover" loading="lazy" /></figure></aside>
+        <figure className="mt-6 overflow-hidden rounded-[1.5rem]"><img src={natureImage} alt="Helena outdoors in nature wearing a hat" className="aspect-[4/3] w-full object-cover" loading="lazy" /></figure></aside>
       </div></section>
 
       <section className="surface-clay py-20 md:py-28"><div className="container-prose grid gap-10 md:grid-cols-12">
@@ -61,7 +61,7 @@ function About() {
         </div>
       </div></section>
 
-      <section className="py-12 md:py-16"><div className="container-prose"><figure className="mx-auto max-w-2xl overflow-hidden rounded-[1.75rem]"><img src={tropicalImage} alt="Helena exploring lush tropical greenery" className="max-h-[650px] w-full object-cover" loading="lazy" /></figure></div></section>
+      <section className="py-12 md:py-16"><div className="container-prose"><figure className="mx-auto max-w-2xl overflow-hidden rounded-[1.75rem]"><img src={tropicalImage} alt="Helena and Emma sharing a moment of laughter" className="max-h-[650px] w-full object-cover" loading="lazy" /></figure></div></section>
 
       <section className="py-14 md:py-20"><div className="container-prose max-w-3xl"><p className="eyebrow">The impact of belonging</p><blockquote className="mt-5 border-l-2 border-terracotta pl-6"><p className="font-serif text-xl leading-relaxed text-foreground md:text-2xl">“Helena’s action in bringing others from minority backgrounds together has helped me to realise that I do belong here and can make a positive impact.”</p><footer className="mt-5 text-sm text-muted-foreground">— Anonymous member of a professional inclusion network</footer></blockquote></div></section>
 
