@@ -102,7 +102,7 @@ function Home() {
               <Link to="/contact" className="rounded-full border border-foreground/25 px-6 py-3 text-sm text-foreground hover:bg-foreground/5">Let's talk</Link>
             </div>
           </div>
-          <div className="md:col-span-5"><img src={heroImg} alt="Helena listening during a coaching conversation" className="hero-photo aspect-[4/5] w-full rounded-[2rem] object-cover shadow-[0_28px_60px_-32px_rgba(60,30,15,.35)]" /></div>
+          <div className="md:col-span-5"><img src={heroImg} alt="Helena listening during a coaching conversation" className="hero-photo aspect-[5/4] md:aspect-[4/4] w-full rounded-[2rem] object-cover object-[50%_40%] shadow-[0_28px_60px_-32px_rgba(60,30,15,.35)]" /></div>
         </div>
       </section>
 
