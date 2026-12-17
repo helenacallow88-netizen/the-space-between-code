@@ -11,7 +11,7 @@ export const Route = createFileRoute("/experiences")({
 const services = [
   { title: "Indian Head Massage", meta: "45 minutes • £45", body: "A calming, seated massage focusing on the upper back, shoulders, neck, head and face. It can help ease everyday tension, encourage relaxation and leave you feeling refreshed and restored." },
   { title: "Head & Hand Massage", meta: "75 minutes • £60", body: "Enjoy the seated Indian Head Massage alongside a nurturing hand massage, giving you more time to unwind, release tension and feel cared for." },
-  { title: "Private Pamper Gatherings", meta: "£45 per person • 4–6 guests", body: "A Little Space Together: a cosy, alcohol-free gathering at my West Hove home sanctuary. Each guest chooses a 30-minute Indian Head or Hand Massage, with a welcome smoothie, herbal teas and homemade treats." },
+  { title: "Private Pamper Gatherings", meta: "£40 per person • 4–6 guests", body: "A Little Space Together: a cosy, alcohol-free gathering at my West Hove home sanctuary. Each guest chooses a 30-minute Indian Head or Hand Massage, with a welcome smoothie, herbal teas and homemade treats." },
  ];
 function Wellbeing() {
   return <><section className="surface-warm"><div className="container-prose grid gap-12 pb-20 pt-16 md:grid-cols-12 md:items-center md:pb-28 md:pt-24"><div className="md:col-span-7"><p className="eyebrow">Wellbeing</p><h1 className="mt-6 text-4xl md:text-6xl">Space to pause, <span className="italic text-terracotta">restore and reconnect.</span></h1><p className="mt-6 font-serif text-xl leading-relaxed md:text-2xl">Rest matters in its own right.</p><p className="mt-5 text-lg leading-relaxed text-muted-foreground">From Indian Head and Hand Massage to intimate pamper gatherings, I create thoughtful spaces for people to slow down, connect and feel cared for.</p><p className="mt-4 text-base font-medium">Based in West Hove • Home appointments and mobile treatments available</p><div className="mt-8 flex flex-wrap gap-3"><Link to="/contact" className="inline-flex rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground">Enquire or book</Link><Link to="/gift-vouchers" className="inline-flex rounded-full border border-foreground/25 px-6 py-3 text-sm text-foreground">Buy a gift voucher</Link></div></div><div className="md:col-span-5"><img src={image} alt="Helena giving an Indian Head Massage" className="brand-hero-photo aspect-[4/5] w-full object-cover" /></div></div></section>
@@ -24,10 +24,10 @@ function Wellbeing() {
       <figure className="mx-auto mt-10 max-w-3xl overflow-hidden rounded-[1.75rem]"><img src="/laughing%20on%20floor.JPG" alt="Friends laughing together during a pamper gathering" className="w-full object-cover" loading="lazy" /></figure><div className="mx-auto mt-5 grid max-w-3xl grid-cols-2 gap-4"><img src="/smoothies.JPG" alt="Welcome smoothies" className="aspect-[4/3] w-full rounded-2xl object-cover" loading="lazy" /><img src="/cheers.JPG" alt="Friends sharing welcome smoothies by the fireplace" className="aspect-[4/3] w-full rounded-2xl object-cover" loading="lazy" /></div>
       <div className="mt-10 rounded-[1.75rem] border border-border bg-card p-8 md:p-10">
         <p className="eyebrow">One gathering, your choice of group size</p>
-        <h3 className="mt-4 text-3xl">£45 per person</h3>
-        <p className="mt-2 text-muted-foreground">Minimum 4, maximum 6 guests (including the organiser). Minimum booking charge £180.</p>
+        <h3 className="mt-4 text-3xl">£40 per person</h3>
+        <p className="mt-2 text-muted-foreground">Minimum 4, maximum 6 guests (including the organiser). Minimum booking charge £160.</p>
         <div className="mt-6 grid gap-3 sm:grid-cols-3">
-          {[{ count: 4, total: 180 }, { count: 5, total: 225 }, { count: 6, total: 270 }].map(option => <div key={option.count} className="rounded-xl border border-border p-5"><p className="text-sm text-muted-foreground">{option.count} guests</p><p className="mt-2 font-serif text-3xl text-terracotta">£{option.total}</p></div>)}
+          {[{ count: 4, total: 160 }, { count: 5, total: 200 }, { count: 6, total: 240 }].map(option => <div key={option.count} className="rounded-xl border border-border p-5"><p className="text-sm text-muted-foreground">{option.count} guests</p><p className="mt-2 font-serif text-3xl text-terracotta">£{option.total}</p></div>)}
         </div>
         <ul className="mt-7 space-y-3 leading-relaxed text-muted-foreground">
           <li>✓ One 30-minute Indian Head or Hand Massage per guest, including the organiser</li>
@@ -35,9 +35,9 @@ function Wellbeing() {
           <li>✓ Cosy, private space to relax and connect</li>
         </ul>
         <h4 className="mt-8 font-serif text-2xl">Booking &amp; payment</h4>
-        <p className="mt-3 leading-relaxed text-muted-foreground">Get in touch to agree your date and group size. A £45 booking payment then secures your gathering and pays for the organiser’s own massage. Other guests can pay their £45 individually through secure payment links, without the organiser needing to collect everyone’s money. The remaining balance is due 72 hours before the gathering.</p>
+        <p className="mt-3 leading-relaxed text-muted-foreground">Get in touch to agree your date and group size. A £40 booking payment then secures your gathering and pays for the organiser’s own massage. Other guests can pay their £40 individually through secure payment links, without the organiser needing to collect everyone’s money. The remaining balance is due 72 hours before the gathering.</p>
         <h4 className="mt-7 font-serif text-2xl">Cancellations</h4>
-        <p className="mt-3 leading-relaxed text-muted-foreground">The organiser’s £45 booking payment is refundable if the gathering is cancelled at least seven days before the agreed date. For bookings made less than seven days ahead, a 24-hour cancellation window applies, provided the cancellation is made at least 72 hours before the gathering. Cancellation arrangements for other guests’ payments will be confirmed before payment.</p>
+        <p className="mt-3 leading-relaxed text-muted-foreground">The organiser’s £40 booking payment is refundable if the gathering is cancelled at least seven days before the agreed date. For bookings made less than seven days ahead, a 24-hour cancellation window applies, provided the cancellation is made at least 72 hours before the gathering. Cancellation arrangements for other guests’ payments will be confirmed before payment.</p>
         <p className="mt-8 text-muted-foreground">Organising a gathering with friends, or treating someone special? You can arrange a date and pay individually, or give the whole gathering as a prepaid gift voucher.</p>
         <div className="mt-5 flex flex-wrap gap-3">
           <Link to="/contact" className="inline-flex w-fit rounded-full bg-primary px-6 py-3 text-sm text-primary-foreground">Enquire about your gathering</Link>
