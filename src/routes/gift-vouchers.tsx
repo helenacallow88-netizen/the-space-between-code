@@ -91,7 +91,7 @@ function GiftVouchers() {
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             {[4, 5, 6].map(count => <article key={count} className="rounded-[1.5rem] border border-border bg-card p-6">
               <p className="eyebrow">{count} guests • One private gathering</p>
-              <p className="mt-3 font-serif text-3xl text-terracotta">{promo ? <><s className="mr-2 text-lg text-muted-foreground">£{count * 45}</s>£{count * 40}</> : <>£{count * 45}</>}</p>
+              <p className="mt-3 font-serif text-3xl text-terracotta">£{count * 40}</p>
             </article>)}
           </div>
           <p className="mt-5 text-muted-foreground">Your voucher covers the whole group. Get in touch after purchase to arrange a mutually convenient date. My resident cat Rey lives at the sanctuary; please consider any guest allergies.</p>
